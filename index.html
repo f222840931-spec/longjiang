@@ -1,0 +1,257 @@
+<!DOCTYPE html>
+<html lang="zh-TW">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>龍江路 · 入住資訊 | Longjiang Rd. · Check-in Guide</title>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@300;400;600&family=Noto+Serif+TC:wght@300;400;500&display=swap" rel="stylesheet">
+<style>
+:root{--cream:#f5f0e8;--white:#faf8f4;--ink:#1a1714;--ink2:#3d3833;--gold:#b8975a;--gold2:#d4b47a;--rust:#8b4a2b;--line:rgba(184,151,90,.28)}
+*{margin:0;padding:0;box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{background:var(--cream);color:var(--ink);font-family:'Noto Serif TC',serif;font-weight:300;line-height:1.85;overflow-x:hidden}
+.en{display:block;color:#7a726b;line-height:1.65;margin-top:3px;font-family:'Cormorant Garamond','Noto Serif TC',serif;font-size:.95rem}
+header{position:relative;text-align:center;padding:84px 24px 40px;border-bottom:1px solid var(--line);background:radial-gradient(ellipse 80% 60% at 50% 0,rgba(184,151,90,.14),transparent)}
+.lang{position:absolute;top:16px;right:16px;display:flex;flex-wrap:wrap;justify-content:flex-end;gap:4px;max-width:calc(100% - 32px)}
+[hidden]{display:none!important}
+.lang button{background:none;border:1px solid var(--line);padding:5px 12px;font-size:11px;letter-spacing:1.5px;cursor:pointer;font-family:'Cormorant Garamond',serif;color:var(--ink2)}
+.lang button.on,.lang button:hover{background:var(--gold);border-color:var(--gold);color:#fff}
+.tag{display:inline-block;font-family:'Cormorant Garamond',serif;font-size:11px;letter-spacing:4px;color:var(--gold);border:1px solid var(--line);padding:6px 18px;margin-bottom:22px}
+h1{font-family:'Cormorant Garamond','Noto Serif TC',serif;font-weight:300;font-size:clamp(2rem,6vw,3rem);letter-spacing:.06em;line-height:1.25}
+.addr{margin-top:16px;font-size:.85rem;color:var(--ink2);letter-spacing:1px}
+nav{display:flex;overflow-x:auto;background:var(--white);border-bottom:1px solid var(--line);position:sticky;top:0;z-index:5}
+nav a{flex:1;min-width:78px;text-align:center;padding:10px;font-size:12px;letter-spacing:2px;line-height:1.4;text-decoration:none;color:var(--ink2);border-right:1px solid var(--line);white-space:nowrap}
+nav a .en{font-size:.72rem;letter-spacing:1px;margin:0;color:var(--gold)}
+nav a:hover{background:var(--gold);color:#fff}
+nav a:hover .en{color:#fff}
+main{max-width:780px;margin:0 auto;padding:0 22px 70px}
+.hello{margin:44px 0 40px;padding:30px 28px;border:1px solid var(--line);background:linear-gradient(135deg,var(--white),rgba(184,151,90,.06));text-align:center;font-size:.95rem;color:var(--ink2)}
+section{margin-bottom:48px;scroll-margin-top:70px}
+h2{font-weight:400;font-size:1.25rem;letter-spacing:.14em;padding-bottom:14px;margin-bottom:22px;border-bottom:1px solid var(--line)}
+h2 .en{font-size:.85rem;letter-spacing:4px;color:var(--gold);text-transform:uppercase}
+.addrbox{border:1px solid var(--line);background:var(--white);padding:20px 24px;margin-bottom:16px;font-size:1rem;letter-spacing:.5px}
+.mapbtn{display:block;text-align:center;background:var(--ink);color:var(--cream);text-decoration:none;padding:18px;letter-spacing:3px;font-size:.92rem;margin-bottom:26px}
+.mapbtn:hover{background:var(--gold)}
+.mapbtn .en{color:var(--gold2);letter-spacing:2px}
+.step{display:grid;grid-template-columns:34px 1fr;gap:16px;padding:16px 0;border-bottom:1px solid rgba(184,151,90,.14)}
+.step:last-child{border-bottom:0}
+.n{width:34px;height:34px;border:1px solid var(--gold);border-radius:50%;display:flex;align-items:center;justify-content:center;font-family:'Cormorant Garamond',serif;color:var(--gold);font-weight:600}
+.t{font-size:.92rem;color:var(--ink2);padding-top:3px}
+.wifi{background:var(--ink);color:var(--cream);padding:26px 30px;display:grid;grid-template-columns:1fr 1fr;gap:20px}
+.wifi label{display:block;font-size:10px;letter-spacing:3px;color:var(--gold2);margin-bottom:4px}
+.wifi span{font-family:'Cormorant Garamond',serif;font-size:1.4rem;letter-spacing:1.5px;word-break:break-all}
+.alert{border-left:3px solid var(--rust);background:rgba(139,74,43,.06);color:var(--rust);padding:16px 20px;font-size:.88rem;margin-top:20px;border-radius:0 4px 4px 0}
+.alert .en{color:var(--rust)}
+.thanks{text-align:center;margin-top:22px;font-size:.88rem;color:var(--ink2)}
+.rule{display:grid;grid-template-columns:30px 1fr;gap:12px;padding:15px 0;border-bottom:1px solid rgba(184,151,90,.14);font-size:.9rem;color:var(--ink2)}
+.rule:last-child{border-bottom:0}
+.rule b.i{font-family:'Cormorant Garamond',serif;color:var(--gold);font-size:.95rem;padding-top:1px}
+.warn{color:var(--rust)}
+h3.grp{font-weight:500;font-size:1rem;letter-spacing:.1em;margin:30px 0 4px}
+h3.grp .en{display:inline;color:var(--gold);letter-spacing:3px;font-size:.85rem;margin-left:8px}
+.place{padding:16px 0;border-bottom:1px solid rgba(184,151,90,.16)}
+.pn{font-weight:500;font-size:.98rem}
+.pn .en{color:var(--gold);letter-spacing:1px;font-weight:400;margin-top:0}
+.pd{font-size:.88rem;color:var(--ink2);margin-top:4px}
+.pl{display:inline-block;margin-top:6px;color:var(--gold);font-size:.8rem;letter-spacing:1.5px;text-decoration:none;border-bottom:1px solid var(--line)}
+.note{font-size:.8rem;color:#8a8078;text-align:center;margin-top:22px}
+.note .en{color:#8a8078}
+.code{display:inline-block;background:var(--ink);color:var(--gold2);font-family:'Cormorant Garamond',serif;font-size:1.05rem;letter-spacing:3px;padding:0 10px;margin:0 2px;border-radius:2px}
+.pending{border:1px dashed var(--gold);background:var(--white);padding:22px 24px;text-align:center;font-size:.92rem;color:var(--ink2)}
+footer{text-align:center;padding:36px 20px;border-top:1px solid var(--line);font-size:.8rem;color:#9c9088;letter-spacing:1.5px}
+footer span{color:var(--gold)}
+@media(max-width:560px){.wifi{grid-template-columns:1fr}header{padding:96px 20px 32px}}
+</style>
+</head>
+<body>
+
+<body>
+
+<body>
+
+<header>
+  <div class="lang">
+    <button class="on" onclick="setLang('both',this)">中/EN</button>
+    <button onclick="setLang('zh',this)">中文</button>
+    <button onclick="setLang('en',this)">EN</button>
+    <button onclick="setLang('ja',this)">日本語</button>
+    <button onclick="setLang('ko',this)">한국어</button>
+  </div>
+  <div class="tag">TAIPEI · ZHONGSHAN DISTRICT</div>
+  <h1><span class="zh" data-l="zh">入住資訊</span><span class="en" data-l="en" style="font-size:1.6rem;color:var(--ink)">Check-in Guide</span><span class="en" data-l="ja" style="font-size:1.6rem;color:var(--ink)">チェックインガイド</span><span class="en" data-l="ko" style="font-size:1.6rem;color:var(--ink)">체크인 안내</span></h1>
+  <div class="addr"><span class="zh" data-l="zh">台北市中山區龍江路149巷24號</span><span class="en" data-l="en">No. 24, Aly. 149, Longjiang Rd., Zhongshan Dist., Taipei City</span><span class="en" data-l="ja">台北市中山區龍江路149巷24號</span><span class="en" data-l="ko">타이베이시 중산구 룽장로 149항 24호</span></div>
+</header>
+
+<nav>
+  <a href="#checkin"><span class="zh" data-l="zh">入住</span><span class="en" data-l="en">Check-in</span><span class="en" data-l="ja">チェックイン</span><span class="en" data-l="ko">체크인</span></a>
+  <a href="#wifi"><span class="zh" data-l="zh">WiFi</span><span class="en" data-l="en">WiFi</span><span class="en" data-l="ja">WiFi</span><span class="en" data-l="ko">WiFi</span></a>
+  <a href="#rules"><span class="zh" data-l="zh">規則</span><span class="en" data-l="en">Rules</span><span class="en" data-l="ja">ルール</span><span class="en" data-l="ko">이용 규칙</span></a>
+  <a href="#policy"><span class="zh" data-l="zh">政策</span><span class="en" data-l="en">Policy</span><span class="en" data-l="ja">ポリシー</span><span class="en" data-l="ko">예약 규정</span></a>
+  <a href="#nearby"><span class="zh" data-l="zh">周邊</span><span class="en" data-l="en">Nearby</span><span class="en" data-l="ja">周辺情報</span><span class="en" data-l="ko">주변 정보</span></a>
+</nav>
+
+<main>
+<div class="hello">
+    <div class="zh" data-l="zh">您好，歡迎入住！<br>請依照以下步驟進入房間，如有任何問題，歡迎隨時與我們聯繫。</div>
+    <div class="en" data-l="en">Hello, welcome! Please follow the steps below to reach your room. If you have any questions, feel free to contact us.</div><div class="en" data-l="ja">ようこそお越しくださいました！以下の手順でお部屋までお進みください。ご不明な点がございましたら、お気軽にご連絡ください。</div><div class="en" data-l="ko">안녕하세요, 환영합니다! 아래 순서대로 객실까지 이동해 주세요. 궁금한 점이 있으시면 언제든지 연락해 주세요.</div>
+  </div>
+
+  <section id="checkin">
+    <h2><span class="zh" data-l="zh">入住指南</span><span class="en" data-l="en">Check-in instructions</span><span class="en" data-l="ja">チェックイン案内</span><span class="en" data-l="ko">체크인 안내</span></h2>
+    <div class="addrbox">📍 <span class="zh" data-l="zh">台北市中山區龍江路149巷24號</span><span class="en" data-l="en">No. 24, Aly. 149, Longjiang Rd., Zhongshan Dist., Taipei City</span><span class="en" data-l="ja">台北市中山區龍江路149巷24號</span><span class="en" data-l="ko">타이베이시 중산구 룽장로 149항 24호</span></div>
+    <a class="mapbtn" href="https://www.google.com/maps/search/?api=1&amp;query=台北市中山區龍江路149巷24號" target="_blank" rel="noopener"><span class="zh" data-l="zh">在 Google 地圖開啟</span><span class="en" data-l="en">Open in Google Maps</span><span class="en" data-l="ja">Googleマップで開く</span><span class="en" data-l="ko">구글 지도에서 열기</span></a>
+
+    <div class="step"><div class="n">1</div><div class="t">
+      <span class="zh" data-l="zh">抵達房源時，<b>大門右側</b>輸入密碼 <span class="code">1688</span> 開啟大門。</span><span class="en" data-l="en">When you arrive, enter <span class="code">1688</span> on the keypad <b>on the right of the main door</b> to open the door.</span><span class="en" data-l="ja">到着したら、<b>玄関ドアの右側</b>で暗証番号 <span class="code">1688</span> を入力してドアを開けてください。</span><span class="en" data-l="ko">도착하시면 <b>현관문 오른쪽</b>에서 비밀번호 <span class="code">1688</span>을 입력해 문을 열어 주세요.</span></div></div>
+    <div class="step"><div class="n">2</div><div class="t">
+      <span class="zh" data-l="zh">請記得隨手<b>關門</b>。</span><span class="en" data-l="en">Please remember to <b>close the door</b> behind you.</span><span class="en" data-l="ja">入ったら<b>ドアを閉める</b>のをお忘れなく。</span><span class="en" data-l="ko">들어오신 후 <b>문을 꼭 닫아</b> 주세요.</span></div></div>
+    <div class="step"><div class="n">3</div><div class="t">
+      <span class="zh" data-l="zh">請參閱入住影片抵達您的房間。</span><span class="en" data-l="en">Please follow the check-in video to reach your room.</span><span class="en" data-l="ja">チェックイン動画を見ながらお部屋までお進みください。</span><span class="en" data-l="ko">체크인 영상을 보시며 객실까지 이동해 주세요.</span></div></div>
+    <div class="step"><div class="n">4</div><div class="t">
+      <span class="zh" data-l="zh">備有室內拖鞋，請使用室內拖鞋。</span><span class="en" data-l="en">Indoor slippers are provided. Please wear them indoors.</span><span class="en" data-l="ja">室内用スリッパをご用意しています。室内ではスリッパをご利用ください。</span><span class="en" data-l="ko">실내용 슬리퍼가 준비되어 있습니다. 실내에서는 슬리퍼를 사용해 주세요.</span></div></div>
+    <div class="step"><div class="n">5</div><div class="t">
+      <span class="zh" data-l="zh">請輕輕開門，並輕輕關上，進入房內。</span><span class="en" data-l="en">Please open and close the room door gently, and come in.</span><span class="en" data-l="ja">お部屋のドアは静かに開け閉めしてお入りください。</span><span class="en" data-l="ko">객실 문은 조용히 열고 닫으신 후 들어와 주세요.</span></div></div>
+  </section>
+
+  <section id="wifi">
+    <h2><span class="zh" data-l="zh">WiFi</span><span class="en" data-l="en">Internet</span><span class="en" data-l="ja">インターネット</span><span class="en" data-l="ko">인터넷</span></h2>
+    <div class="wifi">
+      <div><label>帳號 · NETWORK</label><span>LJ24</span></div>
+      <div><label>密碼 · PASSWORD</label><span>16881688</span></div>
+    </div>
+    <div class="alert">
+      <span class="zh" data-l="zh">⚠️ 請不要將衛生紙或其他物品丟入馬桶，以免堵塞。若因馬桶堵塞產生維修費用，將收取 NTD $2,000。</span><span class="en" data-l="en">⚠️ Please do NOT flush toilet paper or any other items down the toilet to prevent blockage. A repair fee of NTD $2,000 will be charged for clogs caused by such items.</span><span class="en" data-l="ja">⚠️ トイレットペーパーやその他の物をトイレに流さないでください。詰まりの原因となります。詰まりによる修理費用が発生した場合、NTD $2,000を請求いたします。</span><span class="en" data-l="ko">⚠️ 휴지나 기타 물건을 변기에 버리지 마세요. 막힘의 원인이 됩니다. 막힘으로 인한 수리비가 발생할 경우 NTD $2,000이 청구됩니다.</span>
+    </div>
+    <div class="thanks"><span class="zh" data-l="zh">感謝您的配合，祝您旅途愉快！</span><span class="en" data-l="en">Thank you for your cooperation, and enjoy your stay!</span><span class="en" data-l="ja">ご協力ありがとうございます。どうぞ素敵な旅をお楽しみください！</span><span class="en" data-l="ko">협조해 주셔서 감사합니다. 즐거운 여행 되세요!</span></div>
+  </section>
+
+  <section id="rules">
+    <h2><span class="zh" data-l="zh">住宿規則</span><span class="en" data-l="en">House rules</span><span class="en" data-l="ja">ハウスルール</span><span class="en" data-l="ko">숙박 규칙</span></h2>
+    <div class="rule"><b class="i">01</b><div>
+      <span class="zh" data-l="zh">🚭 房源內<b>全面禁煙</b>，麻煩到室外享用。凡是退房時發現在房源內吸煙者，一律額外酌收清洗費 NTD 2,000 元。P.S. 若有吸菸需求，可前往一樓戶外抽菸。</span><span class="en" data-l="en">🚭 <b>No smoking indoors.</b> Please smoke outside. A cleaning fee of NTD 2,000 will be charged if smoking is found inside at check-out. P.S. If you need to smoke, you may go to the outdoor area on the ground floor.</span><span class="en" data-l="ja">🚭 <b>館内全面禁煙</b>です。喫煙は屋外でお願いします。チェックアウト時に室内での喫煙が確認された場合、清掃費としてNTD 2,000を請求いたします。P.S. 喫煙は1階の屋外でお願いします。</span><span class="en" data-l="ko">🚭 <b>실내 전면 금연</b>입니다. 흡연은 실외에서 해 주세요. 퇴실 시 실내 흡연이 확인되면 청소비 NTD 2,000이 부과됩니다. P.S. 흡연은 1층 야외에서 가능합니다.</span></div></div>
+    <div class="rule"><b class="i">02</b><div>
+      <span class="zh" data-l="zh">🔇 本場所有嚴格的安靜時段規定：<b>晚上 10 點至上午 10 點</b>。請注意房間內電視、音樂等音量，10 點後請保持安靜，以免打擾鄰居。一旦違反規定，第一次給予善意提示，第二次會直接請您退房，並向 Airbnb 反應，同時取消剩餘住宿天數，不做任何退款。<span class="warn"> ⚠️</span></span><span class="en" data-l="en">🔇 Strict quiet hours: <b>10:00 PM – 10:00 AM</b>. Please keep the TV and music volume low and stay quiet after 10 PM so as not to disturb the neighbors. First violation: a friendly reminder. Second violation: you will be asked to check out immediately, we will report to Airbnb, and the remaining nights will be canceled with no refund. <span class="warn">⚠️</span></span><span class="en" data-l="ja">🔇 Giờ yên tĩnh nghiêm ngặt: <b>10:00 tối – 10:00 sáng</b>. Vui lòng giữ âm lượng TV và nhạc thấp, giữ yên lặng sau 10 giờ tối để không làm phiền hàng xóm. Vi phạm lần 1: nhắc nhở thân thiện. Vi phạm lần 2: bạn sẽ được yêu cầu trả phòng ngay, chúng tôi sẽ báo cáo với Airbnb và các đêm còn lại sẽ bị hủy, không hoàn tiền. <span class="warn">⚠️</span></span><span class="en" data-l="ko">🔇 厳格な静粛時間：<b>午後10時〜午前10時</b>。午後10時以降はテレビや音楽の音量を控え、近隣の迷惑にならないようお静かにお過ごしください。違反が1回目の場合は注意をお伝えし、2回目の場合は直ちにご退室いただき、Airbnbに報告のうえ、残りの宿泊日数はキャンセル（返金なし）となります。<span class="warn">⚠️</span></span></div></div>
+    <div class="rule"><b class="i">03</b><div>
+      <span class="zh" data-l="zh">退房請記得檢查隨身物品。</span><span class="en" data-l="en">Please check your belongings before check-out.</span><span class="en" data-l="ja">チェックアウト前に忘れ物がないかご確認ください。</span><span class="en" data-l="ko">퇴실 전 소지품을 꼭 확인해 주세요.</span></div></div>
+    <div class="rule"><b class="i">04</b><div>
+      <span class="zh" data-l="zh">如不慎將食物醬料或飲料打翻，沾到沙發或床單被套上，將額外酌收清洗費 NTD 500 元，請在房源內用餐時多加注意。<span class="warn"> ⚠️</span></span><span class="en" data-l="en">If food, sauce or drinks are spilled on the sofa or bedding, an additional cleaning fee of NTD 500 will be charged. Please be careful when eating indoors. <span class="warn">⚠️</span></span><span class="en" data-l="ja">食べ物・ソース・飲み物をこぼしてソファや寝具が汚れた場合は、別途清掃費NTD 500を請求いたします。室内での飲食にはご注意ください。<span class="warn">⚠️</span></span><span class="en" data-l="ko">음식, 소스, 음료를 쏟아 소파나 침구가 더러워진 경우 청소비 NTD 500이 추가로 부과됩니다. 실내에서 식사하실 때 주의해 주세요. <span class="warn">⚠️</span></span></div></div>
+    <div class="rule"><b class="i">05</b><div>
+      <span class="zh" data-l="zh">💡 響應政府宣導環保節能減碳，離開房間時請隨手關燈、關冷氣，讓我們一起愛護地球的資源。⭐️</span><span class="en" data-l="en">💡 To save energy, please turn off the lights and air conditioning when you leave the room. Let's protect our planet together. ⭐️</span><span class="en" data-l="ja">💡 省エネのため、お部屋を出る際は照明とエアコンを消してください。地球環境を一緒に守りましょう。⭐️</span><span class="en" data-l="ko">💡 에너지 절약을 위해 객실을 나가실 때는 조명과 에어컨을 꺼 주세요. 함께 지구를 지켜요. ⭐️</span></div></div>
+    <div class="rule"><b class="i">06</b><div>
+      <span class="zh" data-l="zh">垃圾袋放在公共區域，免費提供使用。</span><span class="en" data-l="en">Trash bags are in the common area, free to use.</span><span class="en" data-l="ja">ゴミ袋は共用スペースにあります。無料でご利用いただけます。</span><span class="en" data-l="ko">쓰레기봉투는 공용 공간에 있으며 무료로 사용하실 수 있습니다.</span></div></div>
+    <div class="rule"><b class="i">07</b><div>
+      <span class="zh" data-l="zh">🍳 公共區域提供電熱水壺、微波爐、烤吐司機，免費使用。</span><span class="en" data-l="en">🍳 An electric kettle, microwave and toaster are provided in the common area, free to use.</span><span class="en" data-l="ja">🍳 共用スペースに電気ケトル、電子レンジ、トースターをご用意しています。無料でご利用いただけます。</span><span class="en" data-l="ko">🍳 공용 공간에 전기 주전자, 전자레인지, 토스터가 준비되어 있으며 무료로 사용하실 수 있습니다.</span></div></div>
+    <div class="rule"><b class="i">08</b><div>
+      <span class="zh" data-l="zh">房間內有為您準備吹風機。</span><span class="en" data-l="en">A hair dryer is provided in the room.</span><span class="en" data-l="ja">お部屋にヘアドライヤーをご用意しています。</span><span class="en" data-l="ko">객실에 헤어드라이어가 준비되어 있습니다.</span></div></div>
+    <div class="rule"><b class="i">09</b><div>
+      <span class="zh" data-l="zh">戶外公共區域有大型垃圾桶，請在丟棄垃圾前先將垃圾袋綁緊。</span><span class="en" data-l="en">There is a large trash bin in the outdoor common area. Please tie the bag tightly before disposing of it.</span><span class="en" data-l="ja">屋外の共用エリアに大型ゴミ箱があります。捨てる前にゴミ袋の口をしっかり縛ってください。</span><span class="en" data-l="ko">야외 공용 공간에 대형 쓰레기통이 있습니다. 버리기 전에 봉투를 단단히 묶어 주세요.</span></div></div>
+    <div class="rule"><b class="i">10</b><div>
+      <span class="zh" data-l="zh">餐具使用後，請清洗乾淨。</span><span class="en" data-l="en">Please wash all tableware after use.</span><span class="en" data-l="ja">使用後の食器は洗ってください。</span><span class="en" data-l="ko">사용한 식기는 깨끗이 씻어 주세요.</span></div></div>
+    <div class="rule"><b class="i">11</b><div>
+      <span class="zh" data-l="zh">🥿 建議您在室內穿上提供的拖鞋，不要穿鞋進入室內。</span><span class="en" data-l="en">🥿 We recommend wearing the provided slippers indoors. Please do not wear shoes inside.</span><span class="en" data-l="ja">🥿 室内では用意したスリッパのご着用をおすすめします。靴のまま室内に入らないでください。</span><span class="en" data-l="ko">🥿 실내에서는 비치된 슬리퍼를 신어 주세요. 신발을 신고 실내에 들어오지 마세요.</span></div></div>
+  </section>
+
+<section id="policy">
+    <h2><span class="zh" data-l="zh">訂房規定</span><span class="en" data-l="en">Reservation policy</span><span class="en" data-l="ja">予約規定</span><span class="en" data-l="ko">예약 규정</span></h2>
+    <div class="rule"><b class="i">1</b><div>
+      <span class="zh" data-l="zh">訂單一旦確認，<b>不可取消</b>。</span>
+      <span class="en" data-l="en">Once a reservation is confirmed, it <b>cannot be canceled</b>.</span><span class="en" data-l="ja">ご予約確定後の<b>キャンセルはできません</b>。</span><span class="en" data-l="ko">예약이 확정된 후에는 <b>취소할 수 없습니다</b>.</span></div></div>
+    <div class="rule"><b class="i">2</b><div>
+      <span class="zh" data-l="zh"><b>取消或縮短行程規定：</b>因個人原因調整住宿日期或提前退房，剩餘天數視為取消訂單，不做退款。</span>
+      <span class="en" data-l="en"><b>Cancellation / shortened stay:</b> If you change your dates or check out early for personal reasons, the remaining days are treated as a cancellation with <b>no refund</b>.</span><span class="en" data-l="ja"><b>キャンセル・宿泊短縮：</b>個人的な理由で日程を変更した場合や早めにチェックアウトした場合、残りの日数はキャンセル扱いとなり、<b>返金はありません</b>。</span><span class="en" data-l="ko"><b>취소 및 숙박 단축:</b> 개인 사정으로 일정을 변경하거나 일찍 퇴실하시는 경우 남은 일수는 취소로 처리되며 <b>환불되지 않습니다</b>.</span></div></div>
+    <div class="rule"><b class="i">3</b><div>
+      <span class="zh" data-l="zh"><b>延遲退房規定：</b>如果接下來的天數開放預訂，可以延長住宿時間，請先與我們確認。額外費用如下：<br>• 下午 1 點前退房：日費的 50%<br>• 下午 1 點之後退房：日費的 100%<br>延長入住僅適用於客人完成整個預訂的情況。縮短住宿時間則視為取消預訂，請參閱取消規定。</span>
+      <span class="en" data-l="en"><b>Late check-out:</b> If the following dates are available, you may extend your stay. Please check with us first. Extra fees:<br>• Check-out until 1:00 PM: 50% of the daily rate<br>• Check-out after 1:00 PM: 100% of the daily rate<br>Extensions only apply if the guest completes the full reservation. Shortening your stay is treated as a cancellation — see the cancellation policy above.</span><span class="en" data-l="ja"><b>レイトチェックアウト：</b>翌日以降の日程が予約可能な場合、延長が可能です。事前にご相談ください。追加料金：<br>• 午後1時までのチェックアウト：1泊料金の50%<br>• 午後1時以降のチェックアウト：1泊料金の100%<br>延長は、予約期間を最後まで滞在される場合のみ適用されます。宿泊の短縮はキャンセル扱いとなります（上記のキャンセル規定をご参照ください）。</span><span class="en" data-l="ko"><b>레이트 체크아웃:</b> 이후 날짜가 예약 가능한 경우 연장할 수 있습니다. 먼저 저희에게 확인해 주세요. 추가 요금:<br>• 오후 1시까지 퇴실: 1박 요금의 50%<br>• 오후 1시 이후 퇴실: 1박 요금의 100%<br>연장은 예약 기간을 모두 숙박하신 경우에만 적용됩니다. 숙박 단축은 취소로 처리됩니다(위 취소 규정 참조).</span></div></div>
+    <div class="rule"><b class="i">4</b><div>
+      <span class="zh" data-l="zh"><b>延遲退房服務：</b>六月至八月、十二月至一月期間，不提供延遲退房服務。</span>
+      <span class="en" data-l="en"><b>Late check-out service:</b> Not available from June to August and from December to January.</span><span class="en" data-l="ja"><b>レイトチェックアウトサービス：</b>6月〜8月、および12月〜1月はご利用いただけません。</span><span class="en" data-l="ko"><b>레이트 체크아웃 서비스:</b> 6월~8월, 12월~1월에는 제공되지 않습니다.</span></div></div>
+    <div class="rule"><b class="i">5</b><div>
+      <span class="zh" data-l="zh"><b>住宿期間清潔服務：</b>房價不包括住宿期間的清潔服務，若您需要清潔服務，請隨時聯繫我們。</span>
+      <span class="en" data-l="en"><b>Housekeeping during your stay:</b> The room rate does not include housekeeping. If you need cleaning during your stay, please contact us.</span><span class="en" data-l="ja"><b>滞在中の清掃：</b>宿泊料金には滞在中の清掃は含まれておりません。清掃をご希望の場合はお気軽にご連絡ください。</span><span class="en" data-l="ko"><b>숙박 중 청소:</b> 객실 요금에는 숙박 중 청소 서비스가 포함되어 있지 않습니다. 청소가 필요하시면 언제든지 연락해 주세요.</span></div></div>
+  </section>
+  <section id="nearby">
+    <h2><span class="zh" data-l="zh">周邊資訊</span><span class="en" data-l="en">Nearby</span><span class="en" data-l="ja">周辺情報</span><span class="en" data-l="ko">주변 정보</span></h2>
+
+    <h3 class="grp"><span class="zh" data-l="zh">生活機能</span><span class="en" data-l="en">Essentials</span><span class="en" data-l="ja">生活施設</span><span class="en" data-l="ko">편의 시설</span></h3>
+    <div class="place">
+      <div class="pn"><span class="zh" data-l="zh">全家便利商店（龍京店）</span><span class="en" data-l="en">FamilyMart (Longjing Store)</span><span class="en" data-l="ja">ファミリーマート 龍京店</span><span class="en" data-l="ko">패밀리마트 룽징점</span></div>
+      <div class="pd"><span class="zh" data-l="zh">距離約 160 公尺 · 步行約 3 分鐘 · 營業時間：24 小時 · 龍江路102號</span><span class="en" data-l="en">About 160 m · ~3 min walk · Open 24 hours · No. 102, Longjiang Rd.</span><span class="en" data-l="ja">約160m・徒歩約3分・24時間営業・龍江路102號</span><span class="en" data-l="ko">약 160m · 도보 약 3분 · 24시간 영업 · 룽장로 102호</span></div>
+      <a class="pl" href="https://maps.google.com/maps?cid=8507025027168863495" target="_blank" rel="noopener">地圖 MAP →</a>
+    </div>
+    <div class="place">
+      <div class="pn"><span class="zh" data-l="zh">7-ELEVEN 龍京門市</span><span class="en" data-l="en">7-ELEVEN Longjing Store</span><span class="en" data-l="ja">セブン-イレブン 龍京店</span><span class="en" data-l="ko">세븐일레븐 룽징점</span></div>
+      <div class="pd"><span class="zh" data-l="zh">距離約 150 公尺 · 步行約 3 分鐘 · 營業時間：24 小時 · 龍江路104號</span><span class="en" data-l="en">About 150 m · ~3 min walk · Open 24 hours · No. 104, Longjiang Rd.</span><span class="en" data-l="ja">約150m・徒歩約3分・24時間営業・龍江路104號</span><span class="en" data-l="ko">약 150m · 도보 약 3분 · 24시간 영업 · 룽장로 104호</span></div>
+      <a class="pl" href="https://maps.google.com/maps?cid=8842389318484247232" target="_blank" rel="noopener">地圖 MAP →</a>
+    </div>
+    <div class="place">
+      <div class="pn"><span class="zh" data-l="zh">全聯福利中心（興安店）</span><span class="en" data-l="en">PX Mart Supermarket (Xing'an Store)</span><span class="en" data-l="ja">PXマート（全聯）興安店</span><span class="en" data-l="ko">PX마트 슈퍼마켓(싱안점)</span></div>
+      <div class="pd"><span class="zh" data-l="zh">距離約 270 公尺 · 步行約 5 分鐘 · 營業時間：08:00–23:00 · 興安街55號</span><span class="en" data-l="en">About 270 m · ~5 min walk · Open 08:00–23:00 · No. 55, Xing'an St.</span><span class="en" data-l="ja">約270m・徒歩約5分・営業時間：08:00〜23:00・興安街55號</span><span class="en" data-l="ko">약 270m · 도보 약 5분 · 영업시간: 08:00~23:00 · 싱안가 55호</span></div>
+      <a class="pl" href="https://maps.google.com/maps?cid=2680413307784355859" target="_blank" rel="noopener">地圖 MAP →</a>
+    </div>
+    <div class="place">
+      <div class="pn"><span class="zh" data-l="zh">佇12號洗洗睡（自助洗衣）</span><span class="en" data-l="en">Zhu 12 Self-service Laundromat (佇12號洗洗睡)</span><span class="en" data-l="ja">佇12號洗洗睡 セルフコインランドリー</span><span class="en" data-l="ko">佇12號洗洗睡 셀프 빨래방</span></div>
+      <div class="pd"><span class="zh" data-l="zh">距離約 110 公尺 · 步行約 2 分鐘 · 營業時間：24 小時 · 龍江路124巷12號</span><span class="en" data-l="en">About 110 m · ~2 min walk · Open 24 hours · No. 12, Ln. 124, Longjiang Rd.</span><span class="en" data-l="ja">約110m・徒歩約2分・24時間営業・龍江路124巷12號</span><span class="en" data-l="ko">약 110m · 도보 약 2분 · 24시간 영업 · 룽장로 124항 12호</span></div>
+      <a class="pl" href="https://maps.google.com/maps?cid=16470915011576449361" target="_blank" rel="noopener">地圖 MAP →</a>
+    </div>
+    <div class="place">
+      <div class="pn"><span class="zh" data-l="zh">捷淨自助洗衣店</span><span class="en" data-l="en">Jie Jing Self-service Laundromat</span><span class="en" data-l="ja">捷淨 セルフコインランドリー</span><span class="en" data-l="ko">제징 셀프 빨래방</span></div>
+      <div class="pd"><span class="zh" data-l="zh">距離約 290 公尺 · 步行約 5 分鐘 · 營業時間：24 小時 · 遼寧街115號1樓</span><span class="en" data-l="en">About 290 m · ~5 min walk · Open 24 hours · 1F, No. 115, Liaoning St.</span><span class="en" data-l="ja">約290m・徒歩約5分・24時間営業・遼寧街115號1樓</span><span class="en" data-l="ko">약 290m · 도보 약 5분 · 24시간 영업 · 랴오닝가 115호 1층</span></div>
+      <a class="pl" href="https://maps.google.com/maps?cid=4920891875718082070" target="_blank" rel="noopener">地圖 MAP →</a>
+    </div>
+
+    <h3 class="grp"><span class="zh" data-l="zh">美食推薦</span><span class="en" data-l="en">Food</span><span class="en" data-l="ja">グルメ</span><span class="en" data-l="ko">맛집</span></h3>
+    <div class="place">
+      <div class="pn"><span class="zh" data-l="zh">蘿米胖 纖活餐盒（健康餐盒）</span><span class="en" data-l="en">Luo Mi Pang — Healthy Bento</span><span class="en" data-l="ja">蘿米胖 — ヘルシー弁当</span><span class="en" data-l="ko">뤄미팡 — 건강 도시락</span></div>
+      <div class="pd"><span class="zh" data-l="zh">步行約 2 分鐘 · 高纖飽足的健康餐盒，使用小農食材，也有素食與純素選擇。營業：每日 10:30–19:00，建議先預約。</span><span class="en" data-l="en">~2 min walk · High-fiber, filling healthy bento boxes made with small-farm ingredients, with vegetarian and vegan options. Open daily 10:30–19:00; reservations recommended.</span><span class="en" data-l="ja">徒歩約2分・小規模農家の食材を使った食物繊維たっぷりのヘルシー弁当。ベジタリアン・ヴィーガン対応メニューもあります。毎日10:30〜19:00営業、事前予約をおすすめします。</span><span class="en" data-l="ko">도보 약 2분 · 소규모 농가 재료로 만든 식이섬유 풍부한 건강 도시락. 채식·비건 메뉴도 있습니다. 매일 10:30~19:00 영업, 사전 예약을 권장합니다.</span></div>
+      <a class="pl" href="https://maps.google.com/maps?cid=903820666368666285" target="_blank" rel="noopener">地圖 MAP →</a>
+    </div>
+    <div class="place">
+      <div class="pn"><span class="zh" data-l="zh">長春日本料理</span><span class="en" data-l="en">Changchun Japanese Restaurant</span><span class="en" data-l="ja">長春日本料理</span><span class="en" data-l="ko">창춘 일식당</span></div>
+      <div class="pd"><span class="zh" data-l="zh">步行約 3 分鐘 · 新鮮海膽、干貝與鮭魚生魚片很受歡迎，僅收現金。營業：週二至週日 08:30–13:30。</span><span class="en" data-l="en">~3 min walk · Known for fresh sea urchin, scallop and salmon sashimi. Cash only. Open Tue–Sun 08:30–13:30.</span><span class="en" data-l="ja">徒歩約3分・新鮮なウニ、ホタテ、サーモンの刺身が人気。現金のみ。営業時間：火〜日 08:30〜13:30。</span><span class="en" data-l="ko">도보 약 3분 · 신선한 성게, 관자, 연어 회가 인기입니다. 현금만 가능. 영업시간: 화~일 08:30~13:30.</span></div>
+      <a class="pl" href="https://maps.google.com/maps?cid=17679706106818833652" target="_blank" rel="noopener">地圖 MAP →</a>
+    </div>
+    <div class="place">
+      <div class="pn"><span class="zh" data-l="zh">長龍海鮮熱炒（台式熱炒）</span><span class="en" data-l="en">Changlong Seafood Stir-fry — Taiwanese Stir-fry</span><span class="en" data-l="ja">長龍海鮮熱炒 — 台湾風炒め料理</span><span class="en" data-l="ko">창룽 해산물 볶음 — 대만식 볶음 요리</span></div>
+      <div class="pd"><span class="zh" data-l="zh">步行約 3 分鐘 · 牛肉黑胡椒飯、海鮮羹麵、炒飯等台式熱炒，適合朋友聚餐，建議訂位，僅收現金。營業：每日 17:00–23:30。</span><span class="en" data-l="en">~3 min walk · Taiwanese stir-fry such as beef black pepper rice, seafood thick-soup noodles and fried rice — great for groups. Reservations recommended; cash only. Open daily 17:00–23:30.</span><span class="en" data-l="ja">徒歩約3分・牛肉の黒胡椒ご飯、海鮮とろみスープ麺、チャーハンなどの台湾風炒め料理。グループにおすすめ、予約をおすすめします。現金のみ。毎日17:00〜23:30営業。</span><span class="en" data-l="ko">도보 약 3분 · 소고기 후추 덮밥, 해산물 걸쭉한 국수, 볶음밥 등 대만식 볶음 요리. 단체 모임에 좋고 예약을 권장합니다. 현금만 가능. 매일 17:00~23:30 영업.</span></div>
+      <a class="pl" href="https://maps.google.com/maps?cid=9611496702126489162" target="_blank" rel="noopener">地圖 MAP →</a>
+    </div>
+    <div class="place">
+      <div class="pn"><span class="zh" data-l="zh">京食堂精緻自助餐（台式自助餐）</span><span class="en" data-l="en">Jing Shi Tang — Taiwanese Buffet Canteen</span><span class="en" data-l="ja">京食堂 — 台湾式ビュッフェ食堂</span><span class="en" data-l="ko">징스탕 — 대만식 뷔페 식당</span></div>
+      <div class="pd"><span class="zh" data-l="zh">步行約 3 分鐘 · 菜色豐富、價格實惠的台式自助餐，招牌雞腿便當。僅收現金，不接受訂位。營業：每日 10:30–14:00、16:00–20:00。</span><span class="en" data-l="en">~3 min walk · A Taiwanese canteen-style buffet with a wide selection at affordable prices; the chicken leg bento is a signature. Cash only, no reservations. Open daily 10:30–14:00, 16:00–20:00.</span><span class="en" data-l="ja">徒歩約3分・品数が多くお手頃価格の台湾式ビュッフェ食堂。鶏もも肉弁当が名物。現金のみ、予約不可。毎日10:30〜14:00、16:00〜20:00営業。</span><span class="en" data-l="ko">도보 약 3분 · 메뉴가 다양하고 가격이 합리적인 대만식 뷔페 식당으로 닭다리 도시락이 대표 메뉴입니다. 현금만 가능, 예약 불가. 매일 10:30~14:00, 16:00~20:00 영업.</span></div>
+      <a class="pl" href="https://maps.google.com/maps?cid=11224580587693734817" target="_blank" rel="noopener">地圖 MAP →</a>
+    </div>
+    <div class="place">
+      <div class="pn"><span class="zh" data-l="zh">BEPPIN PASTA（義式料理）</span><span class="en" data-l="en">BEPPIN PASTA — Italian</span><span class="en" data-l="ja">BEPPIN PASTA — イタリアン</span><span class="en" data-l="ko">BEPPIN PASTA — 이탈리안</span></div>
+      <div class="pd"><span class="zh" data-l="zh">步行約 3 分鐘 · 日式義大利風味的燉飯與義大利麵，氣氛輕鬆舒適，建議訂位。營業：每日 11:00–21:30。</span><span class="en" data-l="en">~3 min walk · Japanese-style Italian risotto and pasta in a cozy, casual setting; reservations recommended. Open daily 11:00–21:30.</span><span class="en" data-l="ja">徒歩約3分・和風イタリアンのリゾットとパスタ。くつろげるカジュアルな雰囲気。予約をおすすめします。毎日11:00〜21:30営業。</span><span class="en" data-l="ko">도보 약 3분 · 일본풍 이탈리안 리조또와 파스타를 편안한 분위기에서 즐길 수 있습니다. 예약을 권장합니다. 매일 11:00~21:30 영업.</span></div>
+      <a class="pl" href="https://maps.google.com/maps?cid=1051782246313596196" target="_blank" rel="noopener">地圖 MAP →</a>
+    </div>
+    <div class="place">
+      <div class="pn"><span class="zh" data-l="zh">有有1969（台式熱炒）</span><span class="en" data-l="en">You You 1969 — Taiwanese Stir-fry</span><span class="en" data-l="ja">有有1969 — 台湾風炒め料理</span><span class="en" data-l="ko">유유1969 — 대만식 볶음 요리</span></div>
+      <div class="pd"><span class="zh" data-l="zh">步行約 9 分鐘 · 創意台式熱炒餐廳，人氣餐點有冠軍滷肉飯、檸香烤魚乾，建議訂位。營業：週一至週六 11:00–14:00、17:00–21:30。</span><span class="en" data-l="en">~9 min walk · A lively modern take on Taiwanese stir-fry, known for braised pork rice and grilled dried fish with lime; reservations recommended. Open Mon–Sat 11:00–14:00, 17:00–21:30.</span><span class="en" data-l="ja">徒歩約9分・モダンな台湾風炒め料理の人気店。ルーロー飯やライム添えの焼き干し魚が名物。予約をおすすめします。営業時間：月〜土 11:00〜14:00、17:00〜21:30。</span><span class="en" data-l="ko">도보 약 9분 · 모던한 대만식 볶음 요리 인기 식당으로 루러우판과 라임을 곁들인 구운 건어물이 유명합니다. 예약을 권장합니다. 영업시간: 월~토 11:00~14:00, 17:00~21:30.</span></div>
+      <a class="pl" href="https://maps.google.com/maps?cid=14149054633695520397" target="_blank" rel="noopener">地圖 MAP →</a>
+    </div>
+
+    <p class="note"><span class="zh" data-l="zh">距離與步行時間為估算，營業時間可能異動，請以 Google 地圖為準。</span><span class="en" data-l="en">Distances and walking times are estimates. Opening hours may change — please check Google Maps.</span><span class="en" data-l="ja">距離と徒歩時間は目安です。営業時間は変更される場合があります。Googleマップでご確認ください。</span><span class="en" data-l="ko">거리와 도보 시간은 예상치입니다. 영업시간은 변경될 수 있으니 구글 지도에서 확인해 주세요.</span></p>
+  </section>
+</main>
+
+<footer>
+  <span style="color:var(--gold)">龍江路 · Longjiang Rd.</span><br>
+  <span data-l="zh">台北市中山區龍江路149巷24號<br>感謝您的配合，祝您旅途愉快 ✦</span>
+  <span data-l="en">Thank you, enjoy your stay ✦</span>
+  <span data-l="ja">ご協力ありがとうございます。素敵な旅を ✦</span>
+  <span data-l="ko">협조해 주셔서 감사합니다. 즐거운 여행 되세요 ✦</span>
+</footer>
+
+<script>
+function setLang(mode,btn){
+  var show={both:['zh','en'],zh:['zh'],en:['en'],ja:['ja'],ko:['ko']}[mode];
+  document.querySelectorAll('.lang button').forEach(function(b){b.classList.remove('on')});
+  if(btn)btn.classList.add('on');
+  document.querySelectorAll('[data-l]').forEach(function(el){el.hidden=show.indexOf(el.dataset.l)<0});
+  document.documentElement.lang={zh:'zh-TW',both:'zh-TW',en:'en',ja:'ja',ko:'ko'}[mode];
+}
+setLang('both');
+</script>
+</body>
+</html>
